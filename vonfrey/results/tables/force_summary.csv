@@ -1,0 +1,4 @@
+model,inputs,loo_correct,nested_correct,correct_25g,correct_65g,correct_100g
+Method 1,log peak IFR,104,103,35,32,37
+Method 2,"log mean IFR, duration, log peak IFR, peak time",108,108,37,35,36
+Method 3,"20-point IFR curve, log mean IFR, duration",115,114,39,38,38
